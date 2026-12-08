@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@astrojs/node": "^11.1.15",
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "@fontsource/bricolage-grotesque": "^5.1.0",
     "@fontsource/caveat": "^5.1.0",
     "@fontsource/dm-mono": "^5.1.0",
