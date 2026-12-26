@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   ci:
-    uses: Keimelion/Keimelion-Infra/.github/workflows/node-ci.yml@v0.5.1
+    uses: Keimelion/Keimelion-Infra/.github/workflows/node-ci.yml@v0.6.5
 
   release:
     needs: ci
@@ -20,7 +20,7 @@ jobs:
       contents: write
       issues: write
       pull-requests: write
-    uses: Keimelion/Keimelion-Infra/.github/workflows/release.yml@v0.5.1
+    uses: Keimelion/Keimelion-Infra/.github/workflows/release.yml@v0.6.5
     secrets: inherit
 
   # Production image, pulled by the deploy that starts once this workflow is green.
